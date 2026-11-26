@@ -1,5 +1,4 @@
 {
   "name": "Dreame Dehumidifier",
-  "homeassistant": "2024.2.0",
-  "render_readme": true
+  "homeassistant": "2024.2.0"
 }
