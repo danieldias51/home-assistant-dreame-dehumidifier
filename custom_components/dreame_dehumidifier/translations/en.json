@@ -1,0 +1,76 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to DreameHome",
+        "description": "Enter your DreameHome account credentials and region.",
+        "data": {
+          "username": "Email / Username",
+          "password": "Password",
+          "country": "Region",
+          "account_type": "App Account"
+        }
+      },
+      "select_device": {
+        "title": "Select Dehumidifier",
+        "description": "Choose the Dreame dehumidifier to add to Home Assistant.",
+        "data": {
+          "did": "Device"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-authenticate DreameHome",
+        "description": "Update your DreameHome credentials.",
+        "data": {
+          "username": "Email / Username",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to DreameHome cloud.",
+      "invalid_auth": "Invalid DreameHome username or password.",
+      "no_devices_found": "No Dreame dehumidifier (dreame.dehum.*) found on this account."
+    },
+    "abort": {
+      "already_configured": "This dehumidifier is already configured.",
+      "reauth_successful": "Re-authentication succeeded."
+    }
+  },
+  "entity": {
+    "humidifier": {
+      "dehumidifier": {
+        "state_attributes": {
+          "mode": {
+            "state": {
+              "auto": "Auto",
+              "sleep": "Sleep",
+              "clothes_dry": "Clothes Dry",
+              "custom": "Custom"
+            }
+          }
+        }
+      }
+    },
+    "select": {
+      "fan_speed": {
+        "name": "Fan speed",
+        "state": {
+          "low": "Low",
+          "high": "High"
+        }
+      }
+    },
+    "sensor": {
+      "operating_state": {
+        "name": "Operating state",
+        "state": {
+          "working": "Working",
+          "standby": "Standby",
+          "preheating": "Preheating",
+          "air_drying": "Air drying"
+        }
+      }
+    }
+  }
+}
