@@ -7,8 +7,6 @@
   "iot_class": "cloud_push",
   "issue_tracker": "https://github.com/danieldias51/home-assistant-dreame-dehumidifier/issues",
   "requirements": [
-    "certifi>=2023.7.22",
-    "cryptography>=41.0.0",
     "paho-mqtt>=1.6.1",
     "pycryptodome>=3.19.0"
   ],
