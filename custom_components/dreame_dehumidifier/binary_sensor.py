@@ -16,7 +16,12 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
 
 from . import DreameDehumidifierConfigEntry
-from .const import PROP_AIR_DRY_REMAINING, PROP_FAULT, PROP_PREHEATING
+from .const import (
+    FAULT_WATER_TANK_FULL,
+    PROP_AIR_DRY_REMAINING,
+    PROP_FAULT,
+    PROP_PREHEATING,
+)
 from .coordinator import DreameDehumidifierCoordinator
 from .entity import DreameDehumidifierEntity
 
@@ -30,6 +35,14 @@ class DreameBinarySensorEntityDescription(BinarySensorEntityDescription):
 
 
 BINARY_SENSORS: tuple[DreameBinarySensorEntityDescription, ...] = (
+    DreameBinarySensorEntityDescription(
+        key="water_tank_full",
+        name="Water tank full",
+        prop=PROP_FAULT,
+        device_class=BinarySensorDeviceClass.PROBLEM,
+        icon="mdi:cup-water",
+        is_on_fn=lambda v: v == FAULT_WATER_TANK_FULL,
+    ),
     DreameBinarySensorEntityDescription(
         key="preheating",
         name="Preheating",

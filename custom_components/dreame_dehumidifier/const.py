@@ -114,3 +114,7 @@ FAN_NAME_TO_ID: Final = {v: k for k, v in FAN_ID_TO_NAME.items()}
 MIN_HUMIDITY: Final = 30
 MAX_HUMIDITY: Final = 80
 MAX_TIMER_HOURS: Final = 24
+
+# Fault codes (siid=2, piid=2)
+FAULT_NONE: Final = 0
+FAULT_WATER_TANK_FULL: Final = 1

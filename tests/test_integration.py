@@ -131,6 +131,7 @@ class TestDreameDehumidifier(unittest.TestCase):
         self.assertEqual(const.FAN_NAME_TO_ID["high"], const.FAN_HIGH)
         self.assertIn(const.PROP_HUMIDITY, const.ALL_PROPERTIES)
         self.assertIn(const.PROP_PLASMA, const.ALL_PROPERTIES)
+        self.assertEqual(const.FAULT_WATER_TANK_FULL, 1)
         self.assertEqual(len(set(const.ALL_PROPERTIES)), len(const.ALL_PROPERTIES))
 
     def test_parse_mqtt_properties_changed(self) -> None:

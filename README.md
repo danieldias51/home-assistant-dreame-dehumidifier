@@ -10,7 +10,7 @@ No `token` extraction or `dreame_vacuum` dependency is required.
 
 - **Humidifier entity**: Power on/off, target humidity (`30–80%`), operating modes (`Auto`, `Sleep`, `Clothes Dry`, `Custom`), and live action (`drying`, `idle`, `off`).
 - **Sensors**: Current humidity (`%`), ambient temperature (`°C`), operating state (`working`, `standby`, `preheating`, `air_drying`), air dry remaining (`s`), timer remaining (`h`), and fault code.
-- **Binary sensors**: Preheating, air drying active, and fault indicator.
+- **Binary sensors**: Water tank full, preheating, air drying active, and fault indicator.
 - **Fan speed (`select`)**: `Low` / `High`.
 - **Switches**: Swing, Child Lock, Plasma Purification, Auto Dry After Shutdown, Air Drying (starts air dry maintenance or stops active post-shutdown/maintenance air drying), and Keypress Tone.
 - **Number**: Off timer (`0–24` hours; `0` disables).
